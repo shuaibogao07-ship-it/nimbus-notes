@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>A deployment checklist I can actually finish — Nimbus Notes</title>
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="../"><span class="brand-mark" aria-hidden="true">N</span><span>Nimbus Notes</span></a>
+    <nav><a href="../#notes">Notes</a><a href="../#about">About</a></nav>
+  </header>
+  <main>
+    <article class="hero" style="padding-bottom:48px">
+      <p class="eyebrow">Self-hosting · Updated 17 December 2026</p>
+      <h1 style="font-size:clamp(2rem,5vw,3.4rem)">A deployment checklist I can actually finish</h1>
+      <p class="lede">Long checklists get skipped. Mine has six lines, and I read every one before calling a deployment done.</p>
+      <p>Confirm DNS points where I think it does. Confirm TLS renews. Confirm the reverse proxy forwards the real host name. Confirm logs are rotated. Confirm the service starts after a reboot. Confirm the backup from the previous night restores.</p>
+      <p>Write down the rollback command before deploying. If the new version misbehaves, the goal is to return to the last working state in one step, then investigate calmly. Small servers reward boring, reversible changes.</p>
+      <p><a href="../#notes">← Back to all notes</a></p>
+    </article>
+  </main>
+  <footer class="site-footer"><p>© 2026 Nimbus Notes · Built in public.</p></footer>
+</body>
+</html>
