@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>A small, boring backup routine for a 5 GB server — Nimbus Notes</title>
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="../"><span class="brand-mark" aria-hidden="true">N</span><span>Nimbus Notes</span></a>
+    <nav><a href="../#notes">Notes</a><a href="../#about">About</a></nav>
+  </header>
+  <main>
+    <article class="hero" style="padding-bottom:48px">
+      <p class="eyebrow">Linux · Updated 17 December 2026</p>
+      <h1 style="font-size:clamp(2rem,5vw,3.4rem)">A small, boring backup routine for a 5 GB server</h1>
+      <p class="lede">A backup is only useful if it is easy to restore. This note records the simple routine I use for small self-hosted services.</p>
+      <p>Keep three things: application data, configuration files and the list of installed packages. On a small Linux server, a nightly compressed archive of those paths is usually enough to recover from a mistake. Copy it to a second location that is not the same disk, and keep at least a few dated copies.</p>
+      <p>A systemd timer can run the archive step each night. Before trusting it, restore one file into a temporary directory and open it. That single check catches wrong paths, missing permissions and empty archives far earlier than an emergency does.</p>
+      <p><a href="../#notes">← Back to all notes</a></p>
+    </article>
+  </main>
+  <footer class="site-footer"><p>© 2026 Nimbus Notes · Built in public.</p></footer>
+</body>
+</html>
