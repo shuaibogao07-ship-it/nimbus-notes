@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nimbus Notes — Linux, Python and self-hosting notes</title>
+  <meta name="description" content="Nimbus Notes is a public personal knowledge base: practical notes on Linux, Python, SQLite and self-hosting small projects.">
+  <meta property="og:title" content="Nimbus Notes">
+  <meta property="og:description" content="Practical notes on Linux, Python, SQLite and self-hosting small projects.">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="./" aria-label="Nimbus Notes home">
+      <span class="brand-mark" aria-hidden="true">N</span>
+      <span>Nimbus Notes</span>
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="#notes">Notes</a>
+      <a href="#about">About</a>
+      <a href="https://github.com/shuaibogao07-ship-it/nimbus-notes">GitHub</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow">Personal knowledge base · Project journal</p>
+      <h1>Learn in public. Write it down. Make it run.</h1>
+      <p class="lede">
+        Nimbus Notes is my public notebook for Linux administration, Python
+        services, SQLite and the practical work of self-hosting small,
+        useful applications.
+      </p>
+      <div class="hero-actions">
+        <a class="button" href="#notes">Read the notes</a>
+        <a class="text-link" href="#about">Why this project exists →</a>
+      </div>
+    </section>
+
+    <section id="notes" class="section">
+      <div class="section-heading">
+        <h2>Latest notes</h2>
+        <p>Short, reproducible write-ups from real experiments.</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <p class="tag">Linux</p>
+          <h3>A small, boring backup routine for a 5 GB server</h3>
+          <p>What to back up, what to leave out, and a systemd timer that stays easy to read.</p>
+          <a href="notes/backups.html">Read note →</a>
+        </article>
+        <article class="card">
+          <p class="tag">Python</p>
+          <h3>FastAPI and SQLite on half a gigabyte of RAM</h3>
+          <p>Practical settings for a tiny public API, from connection handling to sensible limits.</p>
+          <a href="notes/fastapi.html">Read note →</a>
+        </article>
+        <article class="card">
+          <p class="tag">Self-hosting</p>
+          <h3>A deployment checklist I can actually finish</h3>
+          <p>DNS, TLS, logs, updates and a rollback plan — the short version I keep beside me.</p>
+          <a href="notes/deploy.html">Read note →</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="about" class="section about">
+      <div>
+        <p class="eyebrow">About the project</p>
+        <h2>A notebook that doubles as a production exercise.</h2>
+      </div>
+      <div class="about-copy">
+        <p>
+          Nimbus Notes is written for students and early-career developers who
+          want clear, tested explanations instead of ten-page detours. Every
+          article starts with a real problem I met while learning Linux and
+          deploying small Python applications, then shows the shortest approach
+          that I could understand and maintain.
+        </p>
+        <p>
+          The public landing page and first notes are a static preview today.
+          The production version moves the full archive to a small Linux server
+          running Docker Compose: Caddy for HTTPS, a FastAPI application,
+          SQLite full-text search and generated RSS feeds. The goal is a fast,
+          accessible site that stays useful even on slow connections.
+        </p>
+        <ul class="principles">
+          <li><strong>Small by design.</strong> Plain HTML first, light enhancement where it helps.</li>
+          <li><strong>Reproducible.</strong> Every command includes its context and expected result.</li>
+          <li><strong>Maintained.</strong> Notes are revisited when tools change, with visible update dates.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 Nimbus Notes · Built in public.</p>
+    <p>Contact: <a href="https://github.com/shuaibogao07-ship-it/nimbus-notes/issues">GitHub Issues</a></p>
+  </footer>
+</body>
+</html>
