@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FastAPI and SQLite on half a gigabyte of RAM — Nimbus Notes</title>
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="../"><span class="brand-mark" aria-hidden="true">N</span><span>Nimbus Notes</span></a>
+    <nav><a href="../#notes">Notes</a><a href="../#about">About</a></nav>
+  </header>
+  <main>
+    <article class="hero" style="padding-bottom:48px">
+      <p class="eyebrow">Python · Updated 17 December 2026</p>
+      <h1 style="font-size:clamp(2rem,5vw,3.4rem)">FastAPI and SQLite on half a gigabyte of RAM</h1>
+      <p class="lede">A small API does not need a large stack. The useful constraints are simple: bounded queries, predictable memory use and honest health checks.</p>
+      <p>Run one application worker in a container, keep SQLite on a persistent volume, and enable WAL mode so readers do not block the occasional write. Put a request timeout in front of the app and return clear error responses instead of building an ever-growing queue in memory.</p>
+      <p>Generate the pages that never change at build time or on a schedule. For a personal notebook, most traffic is reading, so caching rendered pages and serving gzip-compressed responses keeps both CPU and memory comfortably small.</p>
+      <p><a href="../#notes">← Back to all notes</a></p>
+    </article>
+  </main>
+  <footer class="site-footer"><p>© 2026 Nimbus Notes · Built in public.</p></footer>
+</body>
+</html>
